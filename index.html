@@ -1,0 +1,584 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Sai Raju Andey | ECE Portfolio</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Animated Background -->
+    <canvas id="particles"></canvas>
+
+    <!-- Navigation -->
+   <header>
+    <nav class="navbar">
+
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="#projects">Projects</a></li>
+            <li><a href="#skills">Skills</a></li>
+            <li><a href="#experience">Experience</a></li>
+            <li><a href="#resume">CV</a>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+
+    </nav>
+</header>
+
+    <!-- Homepage -->
+    <main>
+
+        <section id="home" class="home">
+
+            <div class="home-content">
+
+                <p class="welcome">
+                    WELCOME TO MY PORTFOLIO
+                </p>
+
+                <h1>Hello, I'm Sai Raju Andey</h1>
+
+                <h2>
+                    B.Tech ECE Student
+                    <span>&amp; Semiconductor Enthusiast</span>
+                </h2>
+
+                <p class="intro">
+                    Electronics and Communication Engineering student
+                    interested in semiconductor technology, VLSI,
+                    embedded systems and Artificial Intelligence.
+                    Exploring the intersection of electronics and
+                    intelligent systems through practical projects
+                    and continuous learning.
+                </p>
+
+                <div class="home-buttons">
+
+                    <a href="#projects" class="btn-primary">
+                        View My Work
+                    </a>
+
+                    <a href="#contact" class="btn-secondary">
+                        Get In Touch
+                    </a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
+<!-- ABOUT SECTION -->
+
+<section id="about" class="about-section">
+
+    <div class="section-title">
+        <div class="top-heading-line"></div>
+        <h2>About Me</h2>
+          <div class="heading-line"></div>
+    </div>
+
+    <div class="about-content">
+
+        <p>
+            I am a third-year Electronics and Communication Engineering
+            student with a strong interest in semiconductor technology,
+            VLSI, embedded systems and Artificial Intelligence.
+        </p>
+
+        <p>
+            My academic and project experience includes digital design,
+            FPGA development, MATLAB and Simulink, Python programming
+            and machine learning applications.
+        </p>
+
+        <p>
+            I enjoy exploring the connection between hardware and
+            intelligent software systems while continuously developing
+            my engineering and technical skills.
+        </p>
+
+    </div>
+
+</section>
+<!-- EDUCATION SECTION -->
+
+<section id="education" class="education-section">
+
+    <div class="education-heading">
+
+        <div class="top-heading-line"></div>
+
+        <h2>EDUCATION</h2>
+
+        <div class="heading-line"></div>
+
+    </div>
+
+    <div class="education-card">
+
+        <div class="education-icon">🎓</div>
+
+        <h3>Bachelor of Technology</h3>
+
+        <h4>Electronics and Communication Engineering</h4>
+
+        <p class="university">
+            SRM University – Andhra Pradesh
+        </p>
+
+        <div class="education-details">
+
+            <span>2024 – 2028</span>
+
+            <span>CGPA: 8.61 / 10</span>
+
+        </div>
+
+        <p class="minor">
+            Minor: Marketing
+        </p>
+
+    </div>
+
+</section>
+<!-- FEATURED PROJECTS SECTION -->
+
+<section id="projects" class="projects-section">
+
+    <!-- Heading -->
+    <div class="projects-heading">
+
+        <h2>FEATURED PROJECTS</h2>
+
+        <div class="heading-line"></div>
+
+    </div>
+
+
+    <div class="project-filter">
+
+    <label for="projectCategory">Filter by Category:</label>
+
+    <select id="projectCategory">
+        <option value="all">All Projects</option>
+        <option value="hardware">Hardware</option>
+        <option value="software">Software</option>
+    </select>
+
+</div>
+
+
+    <!-- Project Cards -->
+
+    <div class="projects-grid">
+
+
+        <!-- PROJECT 1: ECE -->
+
+        <div class="project-card" data-category="hardware">
+
+            <div class="project-image">
+                <span>Distributed EV Charging System</span>
+            </div>
+
+            <div class="project-info">
+
+                <h3>Distributed EV Charging Control System</h3>
+
+                <p>
+                    Developed a grid-based distributed electric vehicle
+                    charging system using MATLAB and Simulink.
+                    The system focuses on coordinated charging
+                    and power distribution across multiple EV chargers.
+                </p>
+
+                <div class="project-tags">
+                    <span>MATLAB</span>
+                    <span>Simulink</span>
+                    <span>EV Charging</span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- PROJECT 2: ECE -->
+
+        <div class="project-card" data-category="hardware">
+
+            <div class="project-image">
+                <span>UART Communication</span>
+            </div>
+
+            <div class="project-info">
+
+                <h3>UART Communication using Verilog</h3>
+
+                <p>
+                    Designed UART transmitter and receiver modules
+                    using Verilog HDL. Implemented baud generation
+                    logic and verified serial communication through
+                    simulation using Xilinx Vivado.
+                </p>
+
+                <div class="project-tags">
+                    <span>Verilog HDL</span>
+                    <span>Vivado</span>
+                    <span>Digital Design</span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- PROJECT 3: ECE -->
+
+        <div class="project-card" data-category="hardware">
+
+            <div class="project-image">
+                <span>Flood Monitoring using LoRa</span>
+            </div>
+
+            <div class="project-info">
+
+                <h3>Flood Monitoring & Detection using LoRa</h3>
+
+                <p>
+                    Designed an IoT-based flood monitoring system
+                    using ESP32, ultrasonic sensors, a rain gauge
+                    and LoRa wireless communication for remote
+                    water-level monitoring.
+                </p>
+
+                <div class="project-tags">
+                    <span>ESP32</span>
+                    <span>LoRa</span>
+                    <span>IoT</span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- PROJECT 4: SOFTWARE -->
+
+        <div class="project-card" data-category="software">
+
+            <div class="project-image">
+                <span>Electricity Bill Prediction</span>
+            </div>
+
+            <div class="project-info">
+
+                <h3>Electricity Bill Prediction Web Application</h3>
+
+                <p>
+                    Developed a machine learning-based web application
+                    to predict household electricity bills using
+                    consumption-related features. Used regression
+                    models and a Flask backend.
+                </p>
+
+                <div class="project-tags">
+                    <span>Python</span>
+                    <span>Machine Learning</span>
+                    <span>Flask</span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <!-- PROJECT 5: SOFTWARE -->
+
+        <div class="project-card" data-category="software">
+
+            <div class="project-image">
+                <span>Python Binance Futures Trading Bot</span>
+            </div>
+
+            <div class="project-info">
+
+                <h3>Python Binance Futures Trading Bot</h3>
+
+                <p>
+                    Developed a Python-based trading bot using
+                    technical indicators and Binance API integration.
+                    Explored automated trading logic and strategy
+                    testing in a simulated environment.
+                </p>
+
+                <div class="project-tags">
+                    <span>Python</span>
+                    <span>Binance API</span>
+                    <span>Trading Indicators</span>
+                </div>
+
+            </div>
+
+        </div>
+
+
+    </div>
+
+</section>
+<!-- SKILLS & TECHNOLOGIES SECTION -->
+<section id="skills" class="skills-section">
+
+    <h2 class="skills-title">SKILLS & TECHNOLOGIES</h2>
+    <div class="skills-heading-line"></div>
+
+    <div class="skills-container">
+
+        <!-- Programming Languages -->
+        <div class="skill-card">
+            <h3>Programming Languages</h3>
+            <div class="skill-tags">
+                <span>C</span>
+                <span>C++</span>
+                <span>Python</span>
+    
+                <span>SQL</span>
+            </div>
+        </div>
+
+        <!-- Electronics & Embedded Systems -->
+        <div class="skill-card">
+            <h3>Electronics & Embedded Systems</h3>
+            <div class="skill-tags">
+                <span>Verilog</span>
+                <span>Arduino</span>
+                <span>ESP32</span>
+                <span>Embedded C</span>
+                <span>Sensors & IoT</span>
+            </div>
+        </div>
+
+    
+
+        <!-- Tools & Platforms -->
+        <div class="skill-card">
+            <h3>Tools & Platforms</h3>
+            <div class="skill-tags">
+                <span>MATLAB</span>
+                <span>Simulink</span>
+                <span>Vivado</span>
+                <span>Git</span>
+                <span>GitHub</span>
+                <span>VS Code</span>
+            </div>
+        </div>
+
+    </div>
+
+</section>
+<!-- EXPERIENCE SECTION -->
+<section id="experience" class="experience-section">
+
+    <h2 class="experience-title">EXPERIENCE</h2>
+    <div class="experience-heading-line"></div>
+
+    <div class="experience-container">
+
+        <div class="experience-card">
+
+            <div class="experience-date">Research Internship</div>
+
+            <h3>Research Intern – Quantum Image Processing</h3>
+
+           <h4>SRM University – Andhra Pradesh</h4>
+<h5>Department of Electronics & Communication Engineering</h5>
+
+            <p>
+                Explored quantum computing concepts and quantum-based
+                image representation techniques as part of a research project.
+            </p>
+
+            <div class="experience-tags">
+                <span>Quantum Computing</span>
+                <span>IBM Qiskit</span>
+                <span>FRQI</span>
+                <span>NEQR</span>
+                <span>QHED</span>
+            </div>
+
+        </div>
+
+    </div>
+<!-- CV SECTION -->
+<section id="resume" class="cv-section"></section>
+
+    <h2 class="cv-title">Curriculum Vitae</h2>
+    <div class="cv-heading-line"></div>
+
+    <p class="cv-description">
+        Download my CV to learn more about my education,
+        experience, technical skills, projects and achievements.
+    </p>
+
+    <div class="cv-container">
+
+        <div class="cv-header">
+
+            <h3>Sai Raju Andey - CV</h3>
+
+            <div class="cv-header-buttons">
+
+                <a href="resume/Sai_Raju_CV.pdf"
+                   download
+                   class="cv-download-btn">
+                    ↓ Download CV
+                </a>
+
+                <a href="resume/Sai_Raju_CV.pdf"
+                   target="_blank"
+                   class="cv-fullview-btn">
+                    ⛶ Full View
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="cv-preview">
+            <iframe
+                src="resume/Sai_Raju_CV.pdf#toolbar=0"
+                title="Sai Raju Andey CV">
+            </iframe>
+        </div>
+
+    </div>
+
+</section>
+<!-- CONTACT SECTION -->
+<section id="contact" class="contact-section">
+
+    <h2 class="contact-title">LET'S WORK TOGETHER</h2>
+    <div class="contact-heading-line"></div>
+
+    <p class="contact-description">
+        I'm always interested in hearing about <strong>new opportunities and exciting projects.</strong>
+        <br>
+        Whether you have a question or just want to say hi, feel free to reach out!
+        <br><br>
+        Send me a message using the form below or click on any contact method.
+    </p>
+
+    <!-- MESSAGE FORM -->
+    <div class="contact-form-container">
+
+        <h3>Send Message</h3>
+
+        <form action="mailto:andeysairaju24@gmail.com"
+              method="post"
+              enctype="text/plain">
+
+            <div class="form-row">
+
+                <div class="form-group">
+                    <label for="contactName">Name</label>
+                    <input type="text" id="contactName"
+                           name="Name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="contactEmail">Email</label>
+                    <input type="email" id="contactEmail"
+                           name="Email" required>
+                </div>
+
+            </div>
+
+            <div class="form-group">
+                <label for="contactSubject">Subject</label>
+                <input type="text" id="contactSubject"
+                       name="Subject" required>
+            </div>
+
+            <div class="form-group">
+                <label for="contactMessage">Message</label>
+                <textarea id="contactMessage"
+                          name="Message" rows="6"
+                          required></textarea>
+            </div>
+
+            <button type="submit" class="send-message-btn">
+                ➤ Send Message
+            </button>
+
+        </form>
+
+    </div>
+
+   <!-- CONTACT DETAILS -->
+<div class="contact-details">
+
+    <!-- EMAIL -->
+    <div class="contact-detail-card">
+
+        <div class="contact-icon">✉</div>
+
+        <div class="contact-info">
+            <h3>Email</h3>
+            <p>andeysairaju24@gmail.com</p>
+        </div>
+
+        <button class="copy-btn" type="button"
+            onclick="copyContact('andeysairaju24@gmail.com', this)">
+            ⧉
+        </button>
+
+    </div>
+
+    <!-- LINKEDIN -->
+    <div class="contact-detail-card">
+
+        <div class="contact-icon">in</div>
+
+        <div class="contact-info">
+            <h3>LinkedIn</h3>
+            <p>linkedin.com/in/sai-raju-andey</p>
+        </div>
+
+        <button class="copy-btn" type="button"
+            onclick="copyContact('https://www.linkedin.com/in/sai-raju-andey/', this)">
+            ⧉
+        </button>
+
+    </div>
+
+    <!-- GITHUB -->
+    <div class="contact-detail-card">
+
+        <div class="contact-icon">⌘</div>
+
+        <div class="contact-info">
+            <h3>GitHub</h3>
+            <p>github.com/sairajuandey666</p>
+        </div>
+
+        <button class="copy-btn" type="button"
+            onclick="copyContact('https://github.com/sairajuandey666', this)">
+            ⧉
+        </button>
+
+    </div>
+
+</div>
