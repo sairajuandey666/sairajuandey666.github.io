@@ -481,71 +481,90 @@
         Send me a message using the form below or click on any contact method.
     </p>
 
-    <!-- MESSAGE FORM -->
-    <div class="contact-form-container">
+   
+<!-- CONTACT FORM -->
+<div class="contact-form-container">
 
-        <h3>Send Message</h3>
+    <h3>Send Message</h3>
 
-        <form action="mailto:andeysairaju24@gmail.com"
-              method="post"
-              enctype="text/plain">
+    <form action="https://formsubmit.co/andeysairaju24@gmail.com"
+          method="POST">
 
-            <div class="form-row">
+        <!-- Email settings -->
+        <input type="hidden" name="_subject"
+               value="New Portfolio Contact Message">
 
-                <div class="form-group">
-                    <label for="contactName">Name</label>
-                    <input type="text" id="contactName"
-                           name="Name" required>
-                </div>
+        <input type="hidden" name="_template"
+               value="table">
 
-                <div class="form-group">
-                    <label for="contactEmail">Email</label>
-                    <input type="email" id="contactEmail"
-                           name="Email" required>
-                </div>
+        <!-- Name and Email -->
+        <div class="form-row">
 
+            <div class="form-group">
+                <label for="contactName">Name</label>
+                <input type="text"
+                       id="contactName"
+                       name="name"
+                       placeholder="Your Name"
+                       required>
             </div>
 
             <div class="form-group">
-                <label for="contactSubject">Subject</label>
-                <input type="text" id="contactSubject"
-                       name="Subject" required>
+                <label for="contactEmail">Email</label>
+                <input type="email"
+                       id="contactEmail"
+                       name="email"
+                       placeholder="Your Email"
+                       required>
             </div>
 
-            <div class="form-group">
-                <label for="contactMessage">Message</label>
-                <textarea id="contactMessage"
-                          name="Message" rows="6"
-                          required></textarea>
-            </div>
-
-            <button type="submit" class="send-message-btn">
-                ➤ Send Message
-            </button>
-
-        </form>
-
-    </div>
-
-   <!-- CONTACT DETAILS -->
-<div class="contact-details">
-
-    <!-- EMAIL -->
-    <div class="contact-detail-card">
-
-        <div class="contact-icon">✉</div>
-
-        <div class="contact-info">
-            <h3>Email</h3>
-            <p>andeysairaju24@gmail.com</p>
         </div>
 
-        <button class="copy-btn" type="button"
-            onclick="copyContact('andeysairaju24@gmail.com', this)">
-            ⧉
+        <!-- Subject -->
+        <div class="form-group">
+            <label for="contactSubject">Subject</label>
+            <input type="text"
+                   id="contactSubject"
+                   name="subject"
+                   placeholder="Subject"
+                   required>
+        </div>
+
+        <!-- Message -->
+        <div class="form-group">
+            <label for="contactMessage">Message</label>
+            <textarea id="contactMessage"
+                      name="message"
+                      placeholder="Write your message here..."
+                      required></textarea>
+        </div>
+
+        <!-- Submit -->
+        <button type="submit" class="send-btn">
+            ➤ Send Message
         </button>
 
+    </form>
+
+</div>
+```
+<!-- EMAIL -->
+<div class="contact-detail-card">
+
+    <div class="contact-icon">✉</div>
+
+    <div class="contact-info">
+        <h3>Email</h3>
+        <p>andeysairaju24@gmail.com</p>
     </div>
+
+    <button class="copy-btn" type="button"
+        onclick="copyContact('andeysairaju24@gmail.com', this)">
+        ⧉
+    </button>
+
+</div>
+
 
     <!-- LINKEDIN -->
     <div class="contact-detail-card">
